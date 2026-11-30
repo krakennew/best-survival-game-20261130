@@ -1,7 +1,12 @@
 # Emberwild — Survive the Long Night
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)]](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/krakennew/best-survival-game-20261130/rank.svg)]](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/krakennew/best-survival-game-20261130/reward.svg)]](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
 A complete, original browser survival game for the make.fun bounty
-**"Make the best survival game"** (best-survival-game-20261130-2200).
+**"Make the best survival game"** (best-survival-game-20261130-2200) —
+see the bounty page: https://make.fun/bounty/best-survival-game-20261130-2200.
 
 You wake up in a wild valley with nothing but an axe and an empty stomach.
 Gather by day, build by dusk, and hold the firelight through the night —
