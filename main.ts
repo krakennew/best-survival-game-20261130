@@ -1,12 +1,12 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Emberwild — Survive the Long Night (Node 22, standard library only): an original top-down
+// 2D canvas survival game. The game is this directory's game/ folder, plain static files a
+// desktop browser loads offline (game/index.html and its ES modules, no library and no network
+// request), and this program hands it in. It copies game/ and screenshots/ from beside this
+// file to /output and writes /output/dossier.json, the summary the judge reads, with the
+// vendored make.fun library. Survive four days in the valley: gather wood, stone and berries,
+// craft campfires, torches and a signal fire, and keep the night wolves at bay — health or
+// hunger at zero ends the run, dawn of Day 4 or a signal fire lived through brings rescue.
+// Put 3 or 4 PNG or JPEG screenshots in screenshots/ (the first by name is the cover) and run it.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
@@ -43,6 +43,10 @@ try {
     join(out, 'dossier.json'),
     buildDossier(out, caps),
   );
+  // Emberwild's own hand-in note: what this run copied, so a local run shows the entry is complete.
+  const gameEntries = readdirSync(join(out, 'game'), { recursive: true }).length;
+  const shotEntries = existsSync(join(out, 'screenshots')) ? readdirSync(join(out, 'screenshots')).length : 0;
+  console.log(`Emberwild: handed in ${gameEntries} game entries and ${shotEntries} screenshots; dossier.json written.`);
 } catch (err) {
   if (!(err instanceof DossierError)) throw err;
   // buildDossier stops at its first refusal; print every one, each path with the cap it is over, and exit 1. The
